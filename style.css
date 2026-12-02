@@ -458,3 +458,7 @@ footer{
 footer p{
   text-align: center;
 }
+
+button {
+    color: black;
+}
