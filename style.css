@@ -375,7 +375,7 @@ article div {
   width: 100%;
 }
 h3 {
-    white-space: nowrap;
+    white-space: normal;
 }
 article.icon {
   cursor:default;
